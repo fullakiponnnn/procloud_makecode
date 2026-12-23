@@ -1,0 +1,25 @@
+{
+    "name": "sensoji-makecode",
+    "version": "1.0.0",
+    "description": "Minecraft Education MakeCode project that builds Senso-ji Temple (浅草寺)",
+    "dependencies": {
+        "core": "*",
+        "builder": "*"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "2.1.27",
+        "targetId": "minecraft"
+    },
+    "supportedTargets": [
+        "minecraft"
+    ],
+    "preferredEditor": "tsprj"
+}
